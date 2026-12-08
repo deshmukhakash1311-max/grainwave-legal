@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Grainwave</title>
+  <meta name="description" content="Privacy Policy for Grainwave (com.aistudio.grainwave.synth) by SNEHAKASH LABS.">
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131822;
+      --border: #252e40;
+      --text: #e8edf5;
+      --muted: #9aa6ba;
+      --accent: #4ce0d2;
+      --accent-dim: rgba(76, 224, 210, 0.12);
+    }
+    * { box-sizing: border-box; }
+    .skip-link {
+      position: absolute;
+      left: 0.75rem;
+      top: -100px;
+      background: var(--accent);
+      color: #0b0e14;
+      font-weight: 700;
+      padding: 0.5rem 0.9rem;
+      border-radius: 6px;
+      text-decoration: none;
+      z-index: 100;
+    }
+    .skip-link:focus {
+      top: 0.75rem;
+    }
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 14, 20, 0.94);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav-wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      font-size: 0.95rem;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+    }
+    nav {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      padding: 0.4rem 0.75rem;
+      border-radius: 6px;
+      border: 1px solid transparent;
+    }
+    nav a:hover, nav a.active {
+      color: var(--text);
+      background: var(--surface);
+      border-color: var(--border);
+    }
+    nav a.active {
+      color: var(--accent);
+      border-color: rgba(76, 224, 210, 0.35);
+    }
+    main {
+      max-width: 820px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 2.25rem 1.25rem 3.5rem;
+      flex: 1;
+    }
+    .doc-header {
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.74rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-dim);
+      padding: 0.25rem 0.6rem;
+      border-radius: 4px;
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 0.6rem;
+      font-size: clamp(1.65rem, 3.2vw, 2.2rem);
+      line-height: 1.2;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    h2 {
+      margin: 2rem 0 0.65rem;
+      font-size: 1.2rem;
+      color: var(--text);
+    }
+    p { margin: 0 0 0.95rem; color: #d5dce8; }
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.35rem;
+      color: #d5dce8;
+    }
+    li { margin-bottom: 0.45rem; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      color: var(--accent);
+    }
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 1.1rem 1.25rem;
+      margin: 1.5rem 0;
+      font-size: 0.95rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.25rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    @media print {
+      body { background: #fff; color: #111; }
+      header { position: static; background: #fff; border-color: #ccc; }
+      p, li { color: #222; }
+      .summary-card, code { background: #f5f5f5; border-color: #ccc; color: #111; }
+      a { color: #111; text-decoration: underline; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>GRAINWAVE</span>
+      </a>
+      <nav aria-label="Legal navigation">
+        <a href="index.html">Overview</a>
+        <a class="active" aria-current="page" href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div class="doc-header">
+      <span class="eyebrow">Privacy Policy</span>
+      <h1>Grainwave Privacy Policy</h1>
+      <p class="meta">
+        <strong>Effective Date:</strong> 8 December 2026 &middot;
+        <strong>Developer:</strong> SNEHAKASH LABS &middot;
+        <strong>App:</strong> Grainwave (<code>com.aistudio.grainwave.synth</code>)
+      </p>
+    </div>
+
+    <div class="summary-card">
+      <strong>Plain-language summary:</strong> Grainwave is a standalone offline granular synthesizer. It requires no user account or login, contains no advertising, analytics, or third-party crash-reporting SDKs, and does not upload your audio recordings, samples, presets, or personal data to SNEHAKASH LABS servers.
+    </div>
+
+    <h2>1. Who We Are</h2>
+    <p>
+      This Privacy Policy describes how <strong>SNEHAKASH LABS</strong> ("we", "us", or "our") handles information in connection with the Android application <strong>Grainwave</strong> (package ID <code>com.aistudio.grainwave.synth</code>).
+    </p>
+
+    <h2>2. Information We Do Not Collect</h2>
+    <p>
+      Grainwave does not require registration, login, or user accounts. We do not operate backend servers that collect your personal data, and we do not sell, rent, or trade user data. Specifically, Grainwave does <strong>not</strong> include:
+    </p>
+    <ul>
+      <li>Advertising SDKs or ad-tracking identifiers</li>
+      <li>Analytics SDKs (such as Firebase Analytics)</li>
+      <li>Third-party crash-reporting or behavioral telemetry SDKs</li>
+      <li>Account sign-in or social login SDKs</li>
+    </ul>
+
+    <h2>3. Microphone Recording &amp; Local Audio Samples</h2>
+    <p>
+      Grainwave requests the Android Microphone permission (<code>RECORD_AUDIO</code>) only when you explicitly choose to capture sound using your device's microphone.
+    </p>
+    <ul>
+      <li>Audio you record or import is stored strictly on your device inside the app's private storage directory (<code>samples/</code>).</li>
+      <li>Your microphone audio and imported sample files are never transmitted to SNEHAKASH LABS or any third-party server by Grainwave.</li>
+      <li>You may deny or revoke Microphone permission at any time in your Android device settings; Grainwave's synthesizer, factory presets, and existing samples continue to function without Microphone access.</li>
+    </ul>
+
+    <h2>4. Local App Data &amp; Android Backup Behavior</h2>
+    <p>
+      To preserve your musical work on your device, Grainwave stores app-private files locally, including:
+    </p>
+    <ul>
+      <li>Recorded and imported audio samples and sample index metadata (<code>samples/</code>)</li>
+      <li>User-saved synthesizer presets (<code>user_presets/</code>) and user wavetables (<code>user_wavetables/</code>)</li>
+      <li>Working session autosave state (<code>session/autosave_session.json</code>)</li>
+      <li>MIDI controller mappings (<code>midi_mappings.json</code>) and preset browser workflow preferences (<code>preset_workflow.json</code>)</li>
+    </ul>
+    <p>
+      <strong>Android Auto Backup &amp; Device Transfer:</strong>
+    </p>
+    <ul>
+      <li>Your audio samples directory (<code>samples/</code>) is explicitly <strong>excluded</strong> from Android cloud backup so large audio recordings are not uploaded to Google Drive backup. On Android 12 and newer, samples may still be included if you perform a direct device-to-device transfer.</li>
+      <li>Your local billing verification cache (<code>fx_verified_purchase.xml</code>) is explicitly <strong>excluded</strong> from both Android cloud backup and device-to-device transfer.</li>
+      <li>If you have Android Auto Backup enabled in your device settings, Android may back up your presets, wavetables, MIDI mappings, and session autosave data to your personal Google account under Google's Android backup policies.</li>
+    </ul>
+
+    <h2>5. In-App Purchases (Google Play Billing)</h2>
+    <p>
+      Grainwave offers an optional one-time, non-consumable in-app purchase (<strong>FX Premium</strong>, product ID <code>grainwave_fx_lifetime</code>) processed exclusively through <strong>Google Play Billing</strong>.
+    </p>
+    <ul>
+      <li>All payment processing, billing information (such as cards, UPI, Play balance, billing address, tax calculation, invoices, and refunds) is handled directly by Google Play under the <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>. SNEHAKASH LABS never receives, sees, or stores your payment credentials.</li>
+      <li>When you purchase or restore FX Premium, Google Play supplies a cryptographically signed purchase receipt on your device. Grainwave verifies that signature locally on-device without transmitting your purchase data to SNEHAKASH LABS servers.</li>
+      <li>To remember verified entitlement state offline, Grainwave stores a private local preferences file (<code>fx_verified_purchase</code>) containing only the product ID, a one-way cryptographic hash (<code>SHA-256</code>) of the purchase token (never the raw purchase token), verification/revocation timestamps, and internal integrity flags.</li>
+    </ul>
+
+    <h2>6. Audio Routing, MIDI &amp; Network Permissions</h2>
+    <ul>
+      <li><strong>Audio &amp; MIDI:</strong> Grainwave uses Android audio settings (<code>MODIFY_AUDIO_SETTINGS</code>) and optional USB/Bluetooth MIDI APIs strictly locally for low-latency audio playback and external MIDI controller input.</li>
+      <li><strong>Network State &amp; Internet:</strong> <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions are declared for Google Play Billing connectivity and network availability checks.</li>
+    </ul>
+
+    <h2>7. Platform-Level Services</h2>
+    <p>
+      Because Grainwave is distributed through Google Play on Android, Google Play and the Android operating system may collect platform-level installation, billing, or diagnostic data independently under Google's own privacy policies and device settings.
+    </p>
+
+    <h2>8. Data Retention &amp; Deletion</h2>
+    <p>
+      Because SNEHAKASH LABS does not store your personal data on external servers, all app data remains under your control on your device. You can delete all locally stored Grainwave data at any time by clearing the app's storage in Android Settings or uninstalling Grainwave. (Your Google Play purchase history remains managed by your Google account.)
+    </p>
+
+    <h2>9. Children's Privacy</h2>
+    <p>
+      Grainwave does not knowingly collect personal information from children or any other users.
+    </p>
+
+    <h2>10. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy if Grainwave's functionality changes in future releases (for example, if optional cloud or server-side features are added). Any updates will be published on this page with an updated effective date.
+    </p>
+
+    <h2>11. Contact</h2>
+    <p>
+      If you have any questions about this Privacy Policy, please contact SNEHAKASH LABS at:<br>
+      <a href="mailto:deshmukh.akash@hotmail.com">deshmukh.akash@hotmail.com</a>
+    </p>
+  </main>
+
+  <footer>
+    &copy; 2026 SNEHAKASH LABS &middot; Grainwave &middot;
+    <a href="index.html">Overview</a> &middot;
+    <a href="terms.html">Terms of Use</a>
+  </footer>
+</body>
+</html>

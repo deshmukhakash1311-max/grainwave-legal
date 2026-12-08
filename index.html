@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grainwave — Legal Information</title>
+  <meta name="description" content="Official Privacy Policy and Terms of Use for Grainwave by SNEHAKASH LABS.">
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131822;
+      --surface-hover: #19202e;
+      --border: #252e40;
+      --text: #e8edf5;
+      --muted: #9aa6ba;
+      --accent: #4ce0d2;
+      --accent-dim: rgba(76, 224, 210, 0.12);
+      --amber: #f2b84b;
+    }
+    * { box-sizing: border-box; }
+    .skip-link {
+      position: absolute;
+      left: 0.75rem;
+      top: -100px;
+      background: var(--accent);
+      color: #0b0e14;
+      font-weight: 700;
+      padding: 0.5rem 0.9rem;
+      border-radius: 6px;
+      text-decoration: none;
+      z-index: 100;
+    }
+    .skip-link:focus {
+      top: 0.75rem;
+    }
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top right, rgba(76, 224, 210, 0.08), transparent 42%), var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 14, 20, 0.92);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav-wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      font-size: 0.95rem;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+    }
+    nav {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      padding: 0.4rem 0.75rem;
+      border-radius: 6px;
+      border: 1px solid transparent;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    nav a:hover, nav a.active {
+      color: var(--text);
+      background: var(--surface);
+      border-color: var(--border);
+    }
+    nav a.active {
+      color: var(--accent);
+      border-color: rgba(76, 224, 210, 0.35);
+    }
+    main {
+      max-width: 860px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 3.5rem;
+      flex: 1;
+    }
+    .hero {
+      margin-bottom: 2rem;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-dim);
+      padding: 0.25rem 0.6rem;
+      border-radius: 4px;
+      margin-bottom: 0.85rem;
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 0.6rem;
+      font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      max-width: 62ch;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: 1.15rem;
+      margin: 2rem 0;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      padding: 1.4rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      text-decoration: none;
+      color: var(--text);
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .card:hover {
+      background: var(--surface-hover);
+      border-color: rgba(76, 224, 210, 0.45);
+      transform: translateY(-2px);
+    }
+    .card h2 {
+      margin: 0;
+      font-size: 1.15rem;
+      color: var(--text);
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+      flex: 1;
+    }
+    .card-link {
+      margin-top: 0.5rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .meta-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.4rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .meta-box h3 {
+      margin: 0 0 0.75rem;
+      font-size: 0.95rem;
+      color: var(--text);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .meta-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.5rem 1.25rem;
+      margin: 0;
+    }
+    .meta-list dt {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .meta-list dd {
+      margin: 0.1rem 0 0.6rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+    a.inline {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a.inline:hover { text-decoration: underline; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.25rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>GRAINWAVE</span>
+      </a>
+      <nav aria-label="Legal navigation">
+        <a class="active" aria-current="page" href="index.html">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero">
+      <span class="eyebrow">Official Legal Documents</span>
+      <h1>Grainwave Legal Information</h1>
+      <p class="subtitle">
+        Privacy Policy and Terms of Use for Grainwave, a standalone granular synthesizer for Android developed by SNEHAKASH LABS.
+      </p>
+    </section>
+
+    <section class="grid" aria-label="Legal documents">
+      <a class="card" href="privacy.html">
+        <h2>Privacy Policy</h2>
+        <p>
+          Explains how Grainwave handles microphone recording, local audio samples, presets, Android Auto Backup, and Google Play Billing verification with zero developer-side tracking or accounts.
+        </p>
+        <span class="card-link">Read Privacy Policy &rarr;</span>
+      </a>
+
+      <a class="card" href="terms.html">
+        <h2>Terms of Use</h2>
+        <p>
+          Covers the license to use Grainwave, the optional one-time FX Premium lifetime unlock (<code>grainwave_fx_lifetime</code>), restoration, Google Play refunds, and audio ownership.
+        </p>
+        <span class="card-link">Read Terms of Use &rarr;</span>
+      </a>
+    </section>
+
+    <section class="meta-box" aria-label="Application details">
+      <h3>Application Details</h3>
+      <dl class="meta-list">
+        <div>
+          <dt>Application</dt>
+          <dd>Grainwave</dd>
+        </div>
+        <div>
+          <dt>Android Package ID</dt>
+          <dd><code>com.aistudio.grainwave.synth</code></dd>
+        </div>
+        <div>
+          <dt>Developer</dt>
+          <dd>SNEHAKASH LABS</dd>
+        </div>
+        <div>
+          <dt>Effective Date</dt>
+          <dd>8 December 2026</dd>
+        </div>
+        <div>
+          <dt>Support Contact</dt>
+          <dd><a class="inline" href="mailto:deshmukh.akash@hotmail.com">deshmukh.akash@hotmail.com</a></dd>
+        </div>
+        <div>
+          <dt>Governing Jurisdiction</dt>
+          <dd>India</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 SNEHAKASH LABS &middot; Grainwave &middot;
+    <a class="inline" href="privacy.html">Privacy Policy</a> &middot;
+    <a class="inline" href="terms.html">Terms of Use</a>
+  </footer>
+</body>
+</html>

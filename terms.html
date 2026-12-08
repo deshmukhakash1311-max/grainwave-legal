@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Use — Grainwave</title>
+  <meta name="description" content="Terms of Use for Grainwave (com.aistudio.grainwave.synth) and the FX Premium lifetime unlock by SNEHAKASH LABS.">
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131822;
+      --border: #252e40;
+      --text: #e8edf5;
+      --muted: #9aa6ba;
+      --accent: #4ce0d2;
+      --accent-dim: rgba(76, 224, 210, 0.12);
+    }
+    * { box-sizing: border-box; }
+    .skip-link {
+      position: absolute;
+      left: 0.75rem;
+      top: -100px;
+      background: var(--accent);
+      color: #0b0e14;
+      font-weight: 700;
+      padding: 0.5rem 0.9rem;
+      border-radius: 6px;
+      text-decoration: none;
+      z-index: 100;
+    }
+    .skip-link:focus {
+      top: 0.75rem;
+    }
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 14, 20, 0.94);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav-wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      font-size: 0.95rem;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+    }
+    nav {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      padding: 0.4rem 0.75rem;
+      border-radius: 6px;
+      border: 1px solid transparent;
+    }
+    nav a:hover, nav a.active {
+      color: var(--text);
+      background: var(--surface);
+      border-color: var(--border);
+    }
+    nav a.active {
+      color: var(--accent);
+      border-color: rgba(76, 224, 210, 0.35);
+    }
+    main {
+      max-width: 820px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 2.25rem 1.25rem 3.5rem;
+      flex: 1;
+    }
+    .doc-header {
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.74rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-dim);
+      padding: 0.25rem 0.6rem;
+      border-radius: 4px;
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 0.6rem;
+      font-size: clamp(1.65rem, 3.2vw, 2.2rem);
+      line-height: 1.2;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    h2 {
+      margin: 2rem 0 0.65rem;
+      font-size: 1.2rem;
+      color: var(--text);
+    }
+    p { margin: 0 0 0.95rem; color: #d5dce8; }
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.35rem;
+      color: #d5dce8;
+    }
+    li { margin-bottom: 0.45rem; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      color: var(--accent);
+    }
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 1.1rem 1.25rem;
+      margin: 1.5rem 0;
+      font-size: 0.95rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.25rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    @media print {
+      body { background: #fff; color: #111; }
+      header { position: static; background: #fff; border-color: #ccc; }
+      p, li { color: #222; }
+      .summary-card, code { background: #f5f5f5; border-color: #ccc; color: #111; }
+      a { color: #111; text-decoration: underline; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>GRAINWAVE</span>
+      </a>
+      <nav aria-label="Legal navigation">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a class="active" aria-current="page" href="terms.html">Terms of Use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div class="doc-header">
+      <span class="eyebrow">Terms of Use</span>
+      <h1>Grainwave Terms of Use</h1>
+      <p class="meta">
+        <strong>Effective Date:</strong> 8 December 2026 &middot;
+        <strong>Developer:</strong> SNEHAKASH LABS &middot;
+        <strong>App:</strong> Grainwave (<code>com.aistudio.grainwave.synth</code>)
+      </p>
+    </div>
+
+    <div class="summary-card">
+      <strong>Key points:</strong> Grainwave's core granular synthesizer and factory presets are free to play. The optional <strong>FX Premium</strong> unlock (<code>grainwave_fx_lifetime</code>) is a one-time, non-consumable purchase handled by Google Play with no recurring subscription fees.
+    </div>
+
+    <h2>1. Acceptance of Terms</h2>
+    <p>
+      By downloading, installing, or using <strong>Grainwave</strong> (package ID <code>com.aistudio.grainwave.synth</code>), you agree to these Terms of Use, our <a href="privacy.html">Privacy Policy</a>, and the <a href="https://play.google.com/about/play-terms/" rel="noopener noreferrer" target="_blank">Google Play Terms of Service</a>. If you do not agree, do not install or use the app.
+    </p>
+
+    <h2>2. License to Use Grainwave</h2>
+    <p>
+      SNEHAKASH LABS grants you a limited, non-exclusive, non-transferable, revocable license to install and use Grainwave on compatible Android devices associated with your Google Play account for personal or commercial music creation, subject to these Terms.
+    </p>
+    <p>
+      Except where permitted by applicable law, you agree not to copy, redistribute, sell, repackage, reverse engineer, or attempt to bypass Grainwave's purchase verification or entitlement controls.
+    </p>
+
+    <h2>3. Free Features &amp; Optional FX Premium Lifetime Unlock</h2>
+    <ul>
+      <li><strong>Free Core Application:</strong> Grainwave's granular synthesizer engine, keyboard, modulation workstation, sample tools, and factory presets are available without purchase.</li>
+      <li><strong>FX Premium Unlock (<code>grainwave_fx_lifetime</code>):</strong> Grainwave offers an optional one-time, non-consumable in-app purchase that unlocks full editing and customization of the FX rack.</li>
+      <li><strong>Pricing &amp; Taxes:</strong> FX Premium is a one-time purchase with no recurring subscription. The base price in India is ₹599; however, localized pricing, currency conversion, promotional pricing, and applicable taxes outside or within your region are determined and displayed by Google Play at checkout before you confirm payment.</li>
+      <li><strong>Scope of "Lifetime":</strong> "Lifetime" means a single payment with no renewal fees for the active supported commercial life of the Grainwave Android application on compatible Android devices. It does not guarantee indefinite availability of the application, perpetual compatibility with all future Android OS versions or hardware, or availability on non-Android platforms.</li>
+    </ul>
+
+    <h2>4. Billing, Purchase Restoration &amp; Refunds</h2>
+    <ul>
+      <li><strong>Google Play Billing:</strong> All payments, billing records, and receipts are processed exclusively by Google Play.</li>
+      <li><strong>Restoration Across Reinstalls &amp; Devices:</strong> Your FX Premium entitlement is tied to the Google Play account used to complete the purchase. If you reinstall Grainwave or switch to another compatible Android device signed into the same Google Play account, you can restore FX Premium at no additional charge via Google Play.</li>
+      <li><strong>Pending Purchases:</strong> Certain payment methods may result in a pending purchase status; FX Premium unlocks only after Google Play confirms the purchase as completed.</li>
+      <li><strong>Refunds &amp; Revocations:</strong> Refund requests and cancellations are governed by Google Play's refund policies. If Google Play refunds, cancels, or revokes a purchase, FX Premium editing access will return to the locked state while Grainwave's core synthesizer and factory presets remain usable.</li>
+    </ul>
+
+    <h2>5. User Content &amp; Audio Ownership</h2>
+    <p>
+      You retain ownership of the original music, audio recordings, samples, and presets you create using Grainwave. You are solely responsible for ensuring you hold all necessary rights and permissions for any third-party audio samples you import into the app.
+    </p>
+
+    <h2>6. Intellectual Property</h2>
+    <p>
+      Grainwave's software, DSP code, visual design, interface, factory presets, and branding are the property of SNEHAKASH LABS and its licensors and are protected by applicable intellectual property laws.
+    </p>
+
+    <h2>7. Disclaimer of Warranties</h2>
+    <p>
+      To the fullest extent permitted by applicable law, Grainwave is provided on an "as is" and "as available" basis without warranties of any kind, whether express or implied, including implied warranties of merchantability, fitness for a particular purpose, or uninterrupted or error-free operation. Real-time audio latency and stability depend on your Android device hardware, operating system version, and audio drivers.
+    </p>
+
+    <h2>8. Limitation of Liability</h2>
+    <p>
+      To the fullest extent permitted by applicable law, SNEHAKASH LABS will not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of audio files, samples, presets, or data arising from your use of Grainwave. To the extent liability cannot be excluded, our total aggregate liability for any claim relating to Grainwave or the FX Premium purchase shall not exceed the amount you actually paid for the FX Premium in-app purchase.
+    </p>
+
+    <h2>9. Changes to These Terms</h2>
+    <p>
+      We may update these Terms of Use from time to time. Updated Terms will be posted on this page with a revised effective date. Continued use of Grainwave after updated Terms take effect constitutes acceptance of the revised Terms.
+    </p>
+
+    <h2>10. Governing Law &amp; Contact</h2>
+    <p>
+      These Terms are governed by the laws of <strong>India</strong>, without regard to conflict-of-law principles, except to the extent mandatory consumer protection laws in your country of residence apply.
+    </p>
+    <p>
+      For support or questions regarding these Terms, contact SNEHAKASH LABS at:<br>
+      <a href="mailto:deshmukh.akash@hotmail.com">deshmukh.akash@hotmail.com</a>
+    </p>
+  </main>
+
+  <footer>
+    &copy; 2026 SNEHAKASH LABS &middot; Grainwave &middot;
+    <a href="index.html">Overview</a> &middot;
+    <a href="privacy.html">Privacy Policy</a>
+  </footer>
+</body>
+</html>
